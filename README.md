@@ -110,5 +110,4 @@ Licencia MIT.
 
 ## Páginas oficiales
 
-- [Página oficial de BDN](https://serverflesk.es/bdn/)
 - [ServerFlesk](https://serverflesk.es)
