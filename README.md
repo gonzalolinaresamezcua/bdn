@@ -100,6 +100,15 @@ Los números incluyen cifrado de payload y escritura append-only. La búsqueda e
 
 ## Descarga
 
-Binarios y documentación: https://serverflesk.es/bdn/
+Binario portable Linux x86-64 (GLIBC >= 2.34, AVX2 automático): https://github.com/gonzalolinaresamezcua/bdn/releases/latest/download/bdn-linux-x86_64.tar.gz
+
+Todas las versiones: https://github.com/gonzalolinaresamezcua/bdn/releases
+
+Compatible con Ubuntu 22.04 / 24.04 / 26.04 LTS y con [ServerFlesk](https://serverflesk.es).
 
 Licencia MIT.
+
+## Páginas oficiales
+
+- [Página oficial de BDN](https://serverflesk.es/bdn/)
+- [ServerFlesk](https://serverflesk.es)
